@@ -1,0 +1,10 @@
+# Core runtime dependencies for geo_gedcom
+# These are imported directly by the project modules.
+ged4py
+rapidfuzz
+pycountry
+pycountry-convert
+PyYAML
+geopy
+requests
+numpy
