@@ -136,7 +136,8 @@ def main() -> None:
         starting_person_id = None
         if args.start_person:
             logger.info(f"Finding starting person by name: {args.start_person}")
-            starting_person_id = my_gedcom.find_person_by_name(args.start_person)
+            starting_person = my_gedcom.get_person_by_name(args.start_person)
+            starting_person_id = starting_person.xref_id if starting_person else None
         if not starting_person_id:
             logger.warning("No starting person specified or found, defaulting to first person in GEDCOM")
             starting_person_id = my_gedcom.get_first_person_id()
